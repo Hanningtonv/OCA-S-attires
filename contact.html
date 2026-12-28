@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Orders | OCA'S Attires</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="OCA'S Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">OCA'S</span>
+          <span class="brand-tagline">Together We Can</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="about.html">About & Size Guide</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="https://wa.me/254705414140" target="_blank" class="btn-nav">Order on WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Contact & Custom Orders</h1>
+      <p>Have a question, want to book a fitting, or placing a bulk order? Reach out to us directly.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-grid">
+      <!-- Direct Contact Info -->
+      <div class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>Fastest response is via WhatsApp. Send us a screenshot of any attire you like and your size!</p>
+
+        <div class="contact-card">
+          <h4>Phone / WhatsApp</h4>
+          <p><a href="https://wa.me/254705414140" target="_blank">+254 705414140</a></p>
+        </div>
+
+        <div class="contact-card">
+          <h4>Email</h4>
+          <p><a href="mailto:hello@ocasattires.co.ke">hello@ocasattires.co.ke</a></p>
+        </div>
+
+        <div class="contact-card">
+          <h4>Opening Hours</h4>
+          <p>Monday – Saturday: 8:30 AM – 7:00 PM<br>Sunday: Closed (Online inquiries welcome)</p>
+        </div>
+
+        <div class="contact-card">
+          <h4>Pickup & Delivery</h4>
+          <p>Nairobi CBD Pickup Point (Update with your exact building/stall)<br>Same-day rider delivery & countrywide parcel shipping.</p>
+        </div>
+      </div>
+
+      <!-- Inquiry Form -->
+      <div class="form-card">
+        <h2>Send an Inquiry</h2>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required placeholder="e.g., Jane Mwangi">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp Number</label>
+            <input type="tel" id="phone" required placeholder="e.g., 0712 345 678">
+          </div>
+          <div class="form-group">
+            <label for="inquiryType">Inquiry Type</label>
+            <select id="inquiryType">
+              <option value="General Order">General Order</option>
+              <option value="Custom Sizing / Tailoring">Custom Sizing / Tailoring</option>
+              <option value="Bulk / Corporate / Wedding">Bulk / Corporate / Wedding</option>
+              <option value="Size Exchange / Support">Size Exchange / Support</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message / Measurements / Items Needed</label>
+            <textarea id="message" rows="5" required placeholder="Tell us what attire you need, your preferred color, and size..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold full-width">Send via WhatsApp</button>
+          <p id="formFeedback" class="form-feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Find Us</h2>
+        <p>Visit our pickup point in Nairobi (replace the embed link below with your exact Google Maps pin).</p>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps?q=Nairobi,Kenya&output=embed"
+          width="100%"
+          height="350"
+          style="border:0; border-radius: 10px;"
+          allowfullscreen=""
+          loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="OCA'S Logo" class="footer-logo">
+          <div>
+            <h3>OCA'S</h3>
+            <p class="gold-text">Together We Can</p>
+          </div>
+        </div>
+        <p class="footer-desc">Your trusted destination for every kind of attire in Kenya.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="about.html">About & Size Guide</a></li>
+          <li><a href="contact.html">Contact & Orders</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>WhatsApp: +254 705414140</li>
+          <li>Email: hello@ocasattires.co.ke</li>
+          <li>Nairobi, Kenya</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 OCA'S Attires. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

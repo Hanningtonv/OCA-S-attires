@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalog | OCA'S Attires</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="OCA'S Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">OCA'S</span>
+          <span class="brand-tagline">Together We Can</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="catalog.html" class="active">Catalog</a>
+        <a href="about.html">About & Size Guide</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://wa.me/254705414140" target="_blank" class="btn-nav">Order on WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Collection</h1>
+      <p>Browse all attire categories. Click any piece to choose your size and order straight via WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Search & Sort Controls -->
+      <div class="catalog-controls">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search attires (e.g., suit, hoodie, ankara, dress)...">
+        <select id="sortSelect" class="sort-select">
+          <option value="default">Sort: Featured</option>
+          <option value="low-high">Price: Low to High</option>
+          <option value="high-low">Price: High to Low</option>
+        </select>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="official">Official</button>
+        <button class="filter-btn" data-category="casual">Casual</button>
+        <button class="filter-btn" data-category="streetwear">Streetwear</button>
+        <button class="filter-btn" data-category="dresses">Dresses</button>
+        <button class="filter-btn" data-category="traditional">Traditional</button>
+        <button class="filter-btn" data-category="sportswear">Sportswear</button>
+        <button class="filter-btn" data-category="loungewear">Loungewear</button>
+        <button class="filter-btn" data-category="kids">Kids</button>
+        <button class="filter-btn" data-category="accessories">Accessories</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="product-grid" id="catalogGrid"></div>
+      <p id="noResults" class="no-results" style="display:none;">No attires matched your search. Try another keyword or category.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="OCA'S Logo" class="footer-logo">
+          <div>
+            <h3>OCA'S</h3>
+            <p class="gold-text">Together We Can</p>
+          </div>
+        </div>
+        <p class="footer-desc">Your trusted destination for every kind of attire in Kenya.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="about.html">About & Size Guide</a></li>
+          <li><a href="contact.html">Contact & Orders</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>WhatsApp: +254 705414140</li>
+          <li>Email: hello@ocasattires.co.ke</li>
+          <li>Nairobi, Kenya</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 OCA'S Attires. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

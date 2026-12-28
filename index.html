@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OCA'S | Together We Can — All Types of Attires</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="logo.jpeg" alt="OCA'S Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name">OCA'S</span>
+          <span class="brand-tagline">Together We Can</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">&#9776;</button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="about.html">About & Size Guide</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://wa.me/254705414140" target="_blank" class="btn-nav">Order on WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background: linear-gradient(rgba(43, 13, 20, 0.72), rgba(43, 13, 20, 0.84)), url('air-white.jpeg') center/cover no-repeat;">
+    <div class="container hero-content">
+      <span class="hero-badge">Footwear • Official • Casual • Streetwear • Traditional</span>
+      <h1>Style for Every Occasion</h1>
+      <p>From crisp daily kicks, block heels, and slides to tailored suits, evening gowns, denim, bags, kids' wear, and cozy home essentials — OCA'S brings every style together under one roof.</p>
+      <div class="hero-actions">
+        <a href="catalog.html?category=footwear" class="btn btn-gold">Shop Catalog</a>
+        <a href="https://wa.me/254705414140?text=Hello%20OCA'S!%20I'd%20like%20to%20inquire%20about%20your%20attires." target="_blank" class="btn btn-outline-light">Order on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Category (Footwear First + Original Core Categories) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Shop by Category</h2>
+        <p>Explore every style we stock, curated for men, women, unisex, and kids — ready for workdays, celebrations, weekends, and home.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="catalog.html?category=footwear" class="category-card">
+          <img src="s3.jpeg" alt="Footwear & Sneakers">
+          <div class="category-overlay">
+            <h3>Footwear & Sneakers</h3>
+            <span>Low-tops, runners, slides, and heels built for comfort from morning to night.</span>
+          </div>
+        </a>
+        <a href="catalog.html?category=official" class="category-card">
+          <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80" alt="Official & Suits">
+          <div class="category-overlay">
+            <h3>Official & Formal</h3>
+            <span>Tailored suits, blazers, dress shirts, and sharp office essentials.</span>
+          </div>
+        </a>
+        <a href="catalog.html?category=casual" class="category-card">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=800&q=80" alt="Casual & Streetwear">
+          <div class="category-overlay">
+            <h3>Casual & Streetwear</h3>
+            <span>Graphic tees, hoodies, relaxed denim, and everyday layers.</span>
+          </div>
+        </a>
+        <a href="catalog.html?category=dresses" class="category-card">
+          <img src="https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=800&q=80" alt="Dresses & Evening">
+          <div class="category-overlay">
+            <h3>Dresses & Evening</h3>
+            <span>Maxi gowns, cocktail cuts, and statement pieces for special nights.</span>
+          </div>
+        </a>
+        <a href="catalog.html?category=traditional" class="category-card">
+          <img src="https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=800&q=80" alt="Traditional & Cultural">
+          <div class="category-overlay">
+            <h3>Traditional & Cultural</h3>
+            <span>Ankara sets, kitenge cuts, and cultural outfits for milestones.</span>
+          </div>
+        </a>
+        <a href="catalog.html?category=accessories" class="category-card">
+          <img src="bag1.jpeg" alt="Bags & Accessories">
+          <div class="category-overlay">
+            <h3>Bags & Accessories</h3>
+            <span>Structured totes, belts, ties, and finishing touches.</span>
+          </div>
+        </a>
+        <a href="catalog.html?category=kids" class="category-card">
+          <img src="kid1.jpeg" alt="Kids & Junior Wear">
+          <div class="category-overlay">
+            <h3>Kids & Junior Wear</h3>
+            <span>Play-ready outfits and party sets for younger ones.</span>
+          </div>
+        </a>
+        <a href="catalog.html?category=loungewear" class="category-card">
+          <img src="duv1.jpeg" alt="Loungewear & Home">
+          <div class="category-overlay">
+            <h3>Loungewear & Home</h3>
+            <span>Silk pyjamas, quilted duvets, and bedding bundles.</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Arrivals (Populated by script.js, Footwear First) -->
+  <section class="section bg-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Arrivals</h2>
+        <p>Handpicked favorites across our collection. Tap any card to check fabric details, pick your size, and order straight on WhatsApp.</p>
+      </div>
+      <div class="product-grid" id="featuredGrid"></div>
+      <div class="center-cta">
+        <a href="catalog.html" class="btn btn-dark">Explore Full Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Shop With Us -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Shop OCA'S</h2>
+        <p>Together We Can make dressing well simple — whether you are refreshing your wardrobe, outfitting a team, or setting up a home.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="feature-icon">&#10024;</div>
+          <h3>Checked Quality & Finish</h3>
+          <p>Every pair, suit, bag, garment, and bedding bundle is inspected for stitching, structure, and comfort before dispatch.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">&#128666;</div>
+          <h3>Fast Nairobi & Nationwide Delivery</h3>
+          <p>Same-day rider drop-offs across Nairobi and dependable parcel shipping countrywide, plus convenient pickup.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">&#128260;</div>
+          <h3>Stress-Free Size Exchanges</h3>
+          <p>Unsure between two sizes? Message us within 48 hours of delivery for a smooth swap on eligible items.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Planning a Group Order, Gift Bundle, or Custom Request?</h2>
+      <p>Tell us the sizes, colors, and timeline you need — we will help you put together matching sets, family picks, or bulk orders with clear pricing.</p>
+      <a href="contact.html" class="btn btn-gold">Start an Order Inquiry</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="logo.jpeg" alt="OCA'S Logo" class="footer-logo">
+          <div>
+            <h3>OCA'S</h3>
+            <p class="gold-text">Together We Can</p>
+          </div>
+        </div>
+        <p class="footer-desc">Your trusted destination for footwear, official, casual, streetwear, evening, traditional, activewear, loungewear, kids' wear, and accessories.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalog.html">Catalog</a></li>
+          <li><a href="about.html">About & Size Guide</a></li>
+          <li><a href="contact.html">Contact & Orders</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>WhatsApp: +254 705414140</li>
+          <li>Email: hello@ocasattires.co.ke</li>
+          <li>Nairobi, Kenya</li>
+          <li>Mon – Sat: 8:30 AM – 7:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 OCA'S Attires. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
